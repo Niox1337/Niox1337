@@ -1,4 +1,4 @@
-name: contributions
+name: profile
 
 on:
   schedule:
@@ -20,6 +20,11 @@ jobs:
 
       - name: Draw the contribution beads
         run: node scripts/contributions.mjs "$GITHUB_REPOSITORY_OWNER" dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Draw the Winc card with its current star count
+        run: node scripts/stars.mjs DEEIX-AI/Winc dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
