@@ -1,8 +1,8 @@
 <p>
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
-    <img src="assets/hero-light.webp" width="100%" alt="Zhixiang Feng. I teach machines to find the right answer. I help build Winc, an open-source code editor. I have won two hackathons. Come say hi.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.avif">
+    <img src="assets/hero-light.avif" width="100%" alt="Zhixiang Feng. I teach machines to find the right answer. I help build Winc, an open-source code editor. I have won two hackathons. Come say hi.">
   </picture>
 </p>
 
